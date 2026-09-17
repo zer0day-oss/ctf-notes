@@ -19,11 +19,11 @@ Using my [portscanner](https://github.com/zer0day-oss/portscanner), I was able t
 
 The website seems to be about providing an IT service for businesses. I used the 'view page source' to make sure I haven't overlooked anything. In there I found an html script that has a key with a file that leads to the assets/app.enc directory.
 
-<img src="https://imgur.com/a/BqZ32ct">
+<img src="https://imgur.com/4Rd6DZl.png">
 
 I tried using the key that was present on the page source to decode the app.enc file, but found that even the encoded file was also obfuscated. Therefore, it was just a rabbit hole I dug myself into. Anyway, a few hours into my reconnaissance, I clicked on the 'Client Login' button and was sent to a subdomain, which I needed to add the name of the subdomain to the hosts file. I tried several common user and password combinations that didn't work. This led me to look at the page source to find any clues that can help clear things up. 
 
-<img src="https://imgur.com/QRs4dxC">
+<img src="https://imgur.com/QRs4dxC.png">
 
 
  
